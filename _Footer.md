@@ -1,0 +1,1 @@
+[Home](https://github.com/bluecatlabs/gateway-workflows/wiki)|[BlueCat Intelligent Automation](https://www.bluecatnetworks.com/adaptive-dns/intelligent-automation/)|[BlueCat Home](https://www.bluecatnetworks.com)
