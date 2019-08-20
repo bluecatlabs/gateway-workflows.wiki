@@ -1,0 +1,11 @@
+## Other Integrations Available
+
+| Integration Name  | Description |
+| ------------- | ------------- |
+|[anycast-config-utility](https://github.com/bluecatlabs/anycast-config-utility)|The DNS Edge Anycast Configuration Utility is designed to help you configure service points to be added to an Anycast pool|
+|[absorbaroo](https://github.com/bluecatlabs/absorbaroo)| Absorbaroo downloads Office 365 Whitelists and syncs them to DNS Edge and Meraki SDWAN. Customers using SDWAN for traffic optimization can leverage this workflow to allow safe traffic to Office 365 sites|
+|[rundeck-bluecat-gateway-plugin](https://github.com/bluecatlabs/rundeck-bluecat-gateway-plugin)| This is a Plugin for Rundeck 3.0.8 that provides the ability to call BlueCat Gateway endpoints from the Rundeck UI. This Plugin is built to utilize the rest_api workflow on Gateway versions 18.10.2 or greater|
+|[who-da-for-splunk](https://github.com/bluecatlabs/who-da-for-splunk)| The Who-Da add-on for Splunk is a customized search function that can be used in co-ordination with your search indexes to provide complete visibility of information behind an IP address|
+|[bluecat-gateway-ansible-module](https://github.com/bluecatlabs/bluecat-gateway-ansible-module)|Ansible Playbooks|
+|[identity-bridge](https://github.com/bluecatlabs/identity-bridge)|Identity Bridge is a simple integration between BlueCat Address Manager (BAM), Cisco Identity Services Engine (ISE) and Palo Alto firewalls, to identity users by IP address or MAC address |
+|[bluecat-openstack-drivers](https://github.com/bluecatlabs/bluecat-openstack-drivers)| The BlueCat OpenStack integration consists of three Python-based components: The BlueCat OpenStack Neutron IPAM Driver, which documents OpenStack subnets,ports and compute instances as they are provisioned in Openstack within the BlueCat Address Manager™ (BAM) The BlueCat OpenStack Nova monitor, which sends OpenStack instance FQDNs (A,AAAA and PTRs) to a Bluecat DNS server (BDDS) dynamically, which then forwards updates to Bluecat Address Manager™ (BAM) The Bluecat Neutron monitor, which sends floating IP assignment updates (A,AAAA and PTRs) to Bluecat DNS server dynamically, which then updates the DNS records within Bluecat Address Manager™ (BAM)|
