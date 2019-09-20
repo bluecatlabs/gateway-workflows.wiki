@@ -17,3 +17,10 @@ Below are the list of integration assets:
 ![Hypervisors, CPE and ISR's](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/c/cc/Icon-collaborative.png/50px-Icon-collaborative.png) Hypervisors, CPE and ISR's
 
 ![Discovery, Wireless Lan Controllers, NAC, NCCM](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/f/fc/Dynamic.png/50px-Dynamic.png) [Discovery, Wireless Lan Controllers, NAC, NCCM](https://github.com/bluecatlabs/gateway-workflows/wiki/Discovery,-Wireless-Lan-Controllers,-NAC,-NCCM)
+
+<div align="left">
+<p align="left">
+<img src="https://www.bluecatnetworks.com/wp-content/uploads/2019/04/flex-architecture-intelligent-automation.png" width="5%" height="5%"> 
+<a href="https://github.com/bluecatlabs/gateway-workflows/wiki/Gateway-Automation-workflows">Gateway Automation workflows</a>
+</p>
+</div>
