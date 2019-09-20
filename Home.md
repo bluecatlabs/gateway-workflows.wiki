@@ -1,87 +1,19 @@
-# BlueCat Gateway Workflows
-<div align="center">
-<p align="center">
-<img src="https://www.bluecatnetworks.com/wp-content/uploads/2019/04/flex-architecture-intelligent-automation.png" width="45%" height="45%">
-</p>
-</div>
+Below are the list of integration assets:
 
-BlueCat Gateway™ is a Python-based web utility that leverages the BlueCat Address Manager™ (BAM) API to allow you to create custom workflows for common tasks in order to maximize efficiency of enterprise DNS operations.
+![SDN](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/2/25/Architecture-planning.png/50px-Architecture-planning.png) [SDN](https://github.com/bluecatlabs/gateway-workflows/wiki/SDN)
 
-BlueCat Gateway consists of a set of Python classes forming an API to Address Manager and BlueCat DNS/DHCP Server (BDDS) along with a customized Python Flask web framework for building custom user interfaces and REST endpoints. It can run on most Linux variants with the correct packages installed.
+![SDWAN](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/1/14/Custom-integrations.png/50px-Custom-integrations.png) [SDWAN](https://github.com/bluecatlabs/gateway-workflows/wiki/SDWAN)
 
-## Installation
-The workflows are ready to use; they just need to be placed into the `<bluecat_gateway>/workflows` folder. The same can be done with the community examples.
+![Virtual Data Center](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/e/eb/Hybrid-environments.png/50px-Hybrid-environments.png) [Virtual Data Center](https://github.com/bluecatlabs/gateway-workflows/wiki/Virtual-Data-Center)
 
-This will copy over all of the Example workflows:
+![Security](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/4/4c/Policy-enforcement.png/50px-Policy-enforcement.png) [Security](https://github.com/bluecatlabs/gateway-workflows/wiki/Security)
+ 
+![Cloud](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/e/eb/Hybrid-environments.png/50px-Hybrid-environments.png) [Cloud](https://github.com/bluecatlabs/gateway-workflows/wiki/Cloud)
 
-`cp -r <gateway-example-repo>/Examples/* <bluecat_gateway>/workflows/Examples/.`
+![Orchestration](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/8/81/Hub-and-spoke.png/50px-Hub-and-spoke.png) [Orchestration](https://github.com/bluecatlabs/gateway-workflows/wiki/Orchestration)
 
-If only a specific set of workflows is required they can be copied into the workflows folder individually. However, ensure that there are `__init__.py` files present in your workflows folder structure leading up to the workflow itself. This is required by BlueCat Gateway in order to discover the workflow.
+![Business Applications](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/1/17/Enterprise-sales.png/50px-Enterprise-sales.png) [Business Applications](https://github.com/bluecatlabs/gateway-workflows/wiki/Business-Applications)
 
-## Usage
-Once the workflows have been copied over, just start the BlueCat Gateway container. In order to use the added workflows the permissions have to be adjusted through the administrative permissions workflow. The workflows contained in the Examples folder are always up-to-date with the latest BlueCat Gateway version. This is not the case for the Community workflows. The contributing authors are required to specify the version of BlueCat Gateway for which the workflow was created or updated. While all community workflows will be reviewed, they are delivered "as is".
+![Hypervisors, CPE and ISR's](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/c/cc/Icon-collaborative.png/50px-Icon-collaborative.png) Hypervisors, CPE and ISR's
 
-## Contributions
-Contributing follows a review process: before a workflow is accepted it will be reviewed and then merged into the master branch. It will be the responsibility of the contributor to ensure that their workflow is supported for future releases of BlueCat Gateway.
-
-Please review the [Terms and Conditions](https://github.com/bluecatlabs/gateway-workflows/blob/master/BlueCat%20GitHub%20Contribution%20Agreement%202019.pdf).
-
-## Standards
-When contributing to the Community examples please ensure that the code is of good quality
-- BlueCat Gateway is written with the PEP8 standard in mind
-- Ensure that each function contains a docstring explaining the purpose of the function, the input variables and, the return type
-- Use plenty of comments to describe what the function is doing
-- Use meaningful variable and function names
-
-#### Process
-1. Fork it!
-2. Create your feature branch: `git checkout -b my-new-feature`
-3. Move your workflow into `Community/<your-workflow>`
-4. Create `<your-workflow>/README.md` explaining what the workflow does. Use the Template below.
-5. Commit your changes: `git commit -am 'Add some feature'`
-6. Push to the branch: `git push origin my-new-feature`
-7. Submit a pull request
-
-#### Community Template
-When contributing a workflow ensure that it contains a `README.md` and that **each file** has the following notice header:
-
-```
-Copyright YYYY BlueCat Networks (USA) Inc. and its affiliates
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-
-By: Your Name (youremail@domain.com)
-Date: DD-MM-YYYY
-Gateway Version: X.X.X
-Description: Brief description of what the workflow does and the expected behaviour
-```
-
-
-## License
-
-Copyright 2019 BlueCat Networks (USA) Inc. and its affiliates
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-
-
-
+![Discovery, Wireless Lan Controllers, NAC, NCCM](http://ec2-3-114-117-48.ap-northeast-1.compute.amazonaws.com/images/thumb/f/fc/Dynamic.png/50px-Dynamic.png) [Discovery, Wireless Lan Controllers, NAC, NCCM](https://github.com/bluecatlabs/gateway-workflows/wiki/Discovery,-Wireless-Lan-Controllers,-NAC,-NCCM)
