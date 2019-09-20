@@ -20,7 +20,7 @@ Below are the list of integration assets:
 
 <div align="left">
 <p align="left">
-<img src="https://www.bluecatnetworks.com/wp-content/uploads/2019/04/flex-architecture-intelligent-automation.png" width="8%" height="8%"> 
+<img src="https://www.bluecatnetworks.com/wp-content/uploads/2019/04/flex-architecture-intelligent-automation.png" width="7%" height="7%"> 
 <a href="https://github.com/bluecatlabs/gateway-workflows/wiki/Gateway-Automation-workflows">Gateway Automation workflows</a>
 </p>
 </div>
