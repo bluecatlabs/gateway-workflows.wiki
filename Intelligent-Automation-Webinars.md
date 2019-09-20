@@ -10,3 +10,4 @@ We put together our top content to help you get up and running with DNS automati
 - [Session 5 - Self-Service](https://www.bluecatnetworks.com/resource/making-gateway-work-for-you-better-self-service/)
 - [Session 6 - ITSM Integration](https://www.bluecatnetworks.com/resource/making-gateway-work-for-you-it-service-management-integration/)
 - [Session 7 - Workflow Masterclass](https://www.bluecatnetworks.com/resource/making-gateway-work-for-you-workflow-masterclass/)
+- [Session 8 - Audit Log Info & Bulk Record Export](https://www.bluecatnetworks.com/resource/making-network-automation-work-for-you-audit-log-info-bulk-record-export/)
