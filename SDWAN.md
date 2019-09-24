@@ -16,6 +16,8 @@ When SDWAN is integrated with DNS through a BlueCat service point, administrator
 | Simplicity | Control DNS service points from SDWAN controllers|
 
 
+***
+
 
 | Integration  | Description | Support |
 | ------------- | ------------- | ------------- |
