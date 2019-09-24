@@ -11,7 +11,7 @@ When SDWAN is integrated with DNS through a BlueCat service point, administrator
 | Leverage IAAS | Forward external queries to Cisco Umbrella, endpoint protection systems,, or to MSSPs such as Symantec or LAC for value-added security services|
 | Policy | BlueCat’s vision is to allow SDWAN specify policies, which in turn enables the use of user privilege policies based on network services|
 | Assurance |Provide full visibility and record keeping of all queries and responses, with alert and prevention of risky behavior. Assurance can be channelled through SDN, such as Aruba, Cisco DNA Center, other network control systems. |
-| Cost | Avoid the expensive backhaul route to far away data centers or IAAS POPs (over MPLS and through WebProxy) for trustedservices such as O365 and others. This allows evolutions from SDWAN to IAAS.|
+| Cost | Avoid the expensive backhaul route to far away data centers or IAAS POPs (over MPLS and through WebProxy) for trusted services such as O365 and others. This allows evolutions from SDWAN to IAAS.|
 | Internet Breakout | Leverage BlueCat DNS for internet breakout decisions where DPI is not suitable|
 | Simplicity | Control DNS service points from SDWAN controllers|
 
