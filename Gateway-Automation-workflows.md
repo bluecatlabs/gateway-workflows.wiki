@@ -25,7 +25,6 @@ The Community workflows can be found [here](https://github.com/bluecatlabs/gatew
 
 | Workflow Name  | Description | 
 | ------------- | ------------- |
-| [Discovery and Visibility into AWS](https://github.com/bluecatlabs/gateway-workflows/tree/master/Community/discovery_and_visibility_AWS)|Discovery of AWS VPCs/Subnets/EC2 Instances/Route53 Zone/ELBv2 resources into BlueCat Adaptive DNS. Provides near-realtime updates to state changes in EC2 using Continuous Synchronisation. Automatically builds Amazon DNS (EC2 DNS records) into DNS View Amazon External DNS. Automatically can create a new target domain using EC2 name tags into DNS View Amazon External DNS. Automatically documents Route53 Public and Private Hosted Zones into BlueCat DNS views. Can dynamically update authoritative BlueCat DNS using Selective Deployment.|
 |[CMDB Configuration](https://github.com/bluecatlabs/gateway-workflows/tree/master/Community/ServiceNow%20CMDB/cmdb_configuration)|This is used to configure values used in all workflow's in ServiceNow folder in GitHub|
 |[CMDB Get Computers](https://github.com/bluecatlabs/gateway-workflows/tree/master/Community/ServiceNow%20CMDB/cmdb_computers)|A read only get request to get all the computers in you CMDB|
 |[CMDB Get Netgear](https://github.com/bluecatlabs/gateway-workflows/tree/master/Community/ServiceNow%20CMDB/cmdb_network_gear)|A read only get request to get all the netgear in you CMDB|
