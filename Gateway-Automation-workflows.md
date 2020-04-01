@@ -10,7 +10,7 @@ The Certified workflows can be found [here](https://github.com/bluecatlabs/gatew
 
 | Workflow Name  | Description |
 | ------------- | ------------- |
-|[cisco_aci_example](https://github.com/bluecatlabs/gateway-workflows/tree/master/Certified/cisco_aci_example)|This Certified Cisco ACI workflow allows you to populate Address Manager with data from your Cisco ACI environment. Using this workflow, you can import ACI Tenants and their infrastructure as well as ACI Fabric Devices into Address Manager for visibility alongside your DNS, DHCP, and IPAM infrastructure in BAM |
+|[https://github.com/bluecatlabs/gateway-workflows/tree/master/Certified/cisco_aci)|This Certified Cisco ACI workflow allows you to populate Address Manager with data from your Cisco ACI environment. Using this workflow, you can import ACI Tenants and their infrastructure as well as ACI Fabric Devices into Address Manager for visibility alongside your DNS, DHCP, and IPAM infrastructure in BAM |
 
 
 ***
